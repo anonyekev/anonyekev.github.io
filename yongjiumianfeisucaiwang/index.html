@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久免费素材网_高清无水印素材下载_图片音视频模板</title>
+<meta name="description" content="永久免费素材网提供高清图片、矢量矢量图、背景音乐、视频片段与模板素材，全部免费下载无需注册，每日更新，商用无忧。">
+<meta name="keywords" content="永久免费素材网,免费素材下载,高清无水印图片,免费模板,矢量素材">
+<meta name="author" content="永久免费素材网">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Cpath d='M18 40l10-12 8 10 6-8 8 10v6H18z' fill='%23f2b544'/%3E%3Ccircle cx='24' cy='22' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#164f42;
+  --brand-light:#3f9a83;
+  --accent:#f2b544;
+  --accent-soft:#fbe6b8;
+  --ink:#1c2b28;
+  --ink-2:#41514d;
+  --ink-3:#6d7d79;
+  --line:#dce6e3;
+  --surface:#ffffff;
+  --surface-2:#f4f9f7;
+  --surface-3:#e9f3f0;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,79,66,.10);
+  --shadow-lg:0 18px 44px rgba(22,79,66,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface-2);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:4.1rem;flex-wrap:wrap;padding-top:.4rem;padding-bottom:.4rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--ink);flex-shrink:0}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:2.15rem;height:2.15rem;border-radius:11px;flex-shrink:0;
+  background:linear-gradient(140deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(31,111,92,.32);
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--surface-3);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+  font-weight:600;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--surface-3);color:var(--brand-dark);text-decoration:none}
+.header-cta{
+  margin-left:.4rem;background:var(--brand);color:#fff!important;padding:.55rem 1.05rem;border-radius:10px;
+  font-weight:700;font-size:.93rem;box-shadow:0 4px 14px rgba(31,111,92,.28);
+}
+.header-cta:hover{background:var(--brand-dark);text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(242,181,68,.20),transparent 62%),
+    linear-gradient(160deg,#14544a 0%,#1f6f5c 52%,#2f8c76 100%);
+  color:#fff;padding:3.4rem 0 3.8rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:70px;
+  background:radial-gradient(120% 100% at 50% 100%,var(--surface-2) 62%,transparent 63%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.32rem .85rem;
+  font-size:.84rem;font-weight:600;letter-spacing:.03em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.72rem,4.4vw,2.85rem);line-height:1.24;margin:0 0 .9rem;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.03rem;color:rgba(255,255,255,.9);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:11px;padding:.78rem 1.5rem;font-weight:700;font-size:.98rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#3a2a00;box-shadow:0 8px 22px rgba(242,181,68,.34)}
+.btn-primary:hover{background:#ffc65e;color:#3a2a00;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none}
+.btn-outline{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-outline:hover{background:var(--surface-3);text-decoration:none}
+.hero-stats{display:flex;gap:1.9rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div{min-width:5.2rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:rgba(255,255,255,.82)}
+
+/* hero collage */
+.hero-collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:.85rem}
+.hero-collage figure{
+  margin:0;border-radius:var(--radius);overflow:hidden;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.26);box-shadow:0 14px 30px rgba(0,0,0,.18);
+  position:relative;
+}
+.hero-collage figure:first-child{grid-column:span 2}
+.hero-collage img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/7}
+.hero-collage figure:not(:first-child) img{aspect-ratio:4/3}
+.hero-collage figcaption{
+  position:absolute;left:.7rem;bottom:.6rem;font-size:.78rem;color:#fff;
+  background:rgba(20,60,52,.72);padding:.22rem .6rem;border-radius:8px;font-weight:600;
+}
+
+/* sections */
+main{display:block}
+section{padding:3.4rem 0}
+.section-2{padding-top:1.2rem}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.32rem,2.9vw,1.85rem);margin:0 0 .6rem;font-weight:800;color:var(--ink);letter-spacing:.01em}
+.section-head h2 span{color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-2);font-size:1rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand-light);
+  text-transform:uppercase;margin-bottom:.55rem;
+}
+.panel{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* categories */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.05rem}
+.cat-card{
+  background:var(--surface);border-radius:var(--radius);padding:1.35rem 1.25rem;
+  border:1px solid var(--line);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.cat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-light)}
+.cat-icon{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--surface-3);color:var(--brand-dark);
+}
+.cat-card h3{margin:0;font-size:1.05rem;font-weight:800}
+.cat-card p{margin:0;font-size:.9rem;color:var(--ink-3);line-height:1.65}
+.cat-card .cat-count{font-size:.8rem;font-weight:700;color:var(--brand);margin-top:auto;padding-top:.3rem}
+
+/* filter + works */
+.toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.4rem}
+.search-wrap{position:relative;flex:1 1 16rem;min-width:14rem}
+.search-wrap input{
+  width:100%;padding:.72rem 2.5rem .72rem 1rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.96rem;font-family:inherit;color:var(--ink);background:var(--surface);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(63,154,131,.18)}
+.search-wrap .search-icon{position:absolute;right:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag-btn{
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tag-btn:hover{background:var(--surface-3);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-status{font-size:.88rem;color:var(--ink-3);margin-bottom:1rem;min-height:1.4em}
+
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.work-card{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .22s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.work-thumb{position:relative;overflow:hidden;background:var(--surface-3)}
+.work-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.work-card:hover .work-thumb img{transform:scale(1.06)}
+.work-badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(20,60,52,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .58rem;border-radius:7px;letter-spacing:.03em;
+}
+.work-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{margin:0;font-size:1.02rem;font-weight:800;line-height:1.45}
+.work-meta{font-size:.82rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap}
+.work-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:.32rem;
+  border:1px solid var(--line);background:var(--surface-2);border-radius:9px;padding:.46rem .6rem;
+  font-size:.84rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s,transform .15s;
+}
+.mini-btn:hover{background:var(--surface-3);color:var(--brand-dark);border-color:var(--brand-light)}
+.mini-btn:active{transform:scale(.97)}
+.mini-btn.liked{background:#ffeaea;border-color:#f5a3a3;color:#b23434}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#7a5600}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;background:var(--surface);
+  border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-3);
+}
+
+/* advantages */
+.adv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.adv-item{
+  background:var(--surface);border-radius:var(--radius);padding:1.5rem 1.4rem;border:1px solid var(--line);
+  border-left:4px solid var(--brand-light);transition:box-shadow .2s,transform .2s;
+}
+.adv-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.adv-item h3{margin:0 0 .5rem;font-size:1.05rem;font-weight:800;color:var(--brand-dark)}
+.adv-item p{margin:0;font-size:.92rem;color:var(--ink-2);line-height:1.75}
+
+/* story / editorial */
+.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.story-text p{color:var(--ink-2);font-size:.98rem;margin:0 0 1rem}
+.story-text ul{margin:0 0 1.2rem;padding-left:1.2rem;color:var(--ink-2);font-size:.95rem}
+.story-text li{margin-bottom:.4rem}
+.quote-box{
+  background:linear-gradient(150deg,#14544a,#2a8a73);color:#fff;border-radius:var(--radius);
+  padding:1.9rem 1.6rem;box-shadow:var(--shadow-lg);
+}
+.quote-box p{margin:0 0 1rem;font-size:1.02rem;line-height:1.8;color:rgba(255,255,255,.94)}
+.quote-box cite{font-style:normal;font-size:.88rem;color:var(--accent);font-weight:700}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.15rem;position:relative;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;line-height:1.55;
+}
+.faq-q::after{
+  content:"＋";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-weight:700;font-size:1.15rem;transition:transform .22s;
+}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-item.open{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.94rem;line-height:1.78;border-top:1px dashed var(--line);padding-top:.9rem}
+.faq-item.open .faq-a{display:block;animation:fadeDown .22s ease}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* cta strip */
+.cta-strip{
+  background:linear-gradient(140deg,#1f6f5c,#3f9a83);border-radius:var(--radius);color:#fff;
+  padding:2.2rem 1.8rem;display:flex;gap:1.6rem;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;box-shadow:var(--shadow-lg);
+}
+.cta-strip h2{margin:0 0 .4rem;font-size:1.35rem;font-weight:800}
+.cta-strip p{margin:0;color:rgba(255,255,255,.9);font-size:.95rem;max-width:32rem}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:rgba(255,255,255,.82);padding:2.6rem 0 1.6rem;margin-top:2.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;font-weight:800}
+.site-footer p{font-size:.9rem;line-height:1.8;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:rgba(255,255,255,.8);font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent);text-decoration:underline}
+.footer-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.9rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:rgba(255,255,255,.65);
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:10px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);z-index:200;transition:opacity .25s,transform .25s;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.85rem;height:2.85rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-collage{order:-1}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .adv-grid{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    order:3;flex-basis:100%;margin-left:0;display:none;border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.62rem .7rem}
+  .header-cta{margin-left:auto;padding:.5rem .9rem}
+  .hero{padding:2.4rem 0 2.8rem}
+  .hero-stats{gap:1.3rem}
+  .hero-stats strong{font-size:1.25rem}
+  section{padding:2.5rem 0}
+  .cat-grid,.work-grid,.adv-grid{grid-template-columns:1fr}
+  .cta-strip{padding:1.7rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{gap:.6rem}
+}
+@media (max-width:420px){
+  .hero-collage{grid-template-columns:1fr}
+  .hero-collage figure:first-child{grid-column:span 1}
+  .logo{font-size:1.02rem}
+  .logo-mark{width:1.9rem;height:1.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="永久免费素材网 首页">
+      <span class="logo-mark" aria-hidden="true">素</span>
+      <span>永久免费素材网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#categories">素材分类</a></li>
+        <li><a href="#works">热门素材</a></li>
+        <li><a href="#advantages">下载优势</a></li>
+        <li><a href="#story">平台动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="header-cta" href="#works">立即下载</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="hero-badge">✦ 每日更新 · 无需注册 · 可商用</span>
+        <h1 id="heroTitle">永久免费素材网：把好素材留给每一个创作者</h1>
+        <p class="lead">从高清图片到矢量图形，从背景音乐到视频片段与版式模板，永久免费素材网把所有精选资源集中在同一个作品库中，随时检索、即点即下，不设积分与会员门槛。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览今日素材</a>
+          <a class="btn btn-ghost" href="#advantages">了解下载优势</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12.6 万+</strong><span>可下载素材</span></div>
+          <div><strong>320</strong><span>每日新增资源</span></div>
+          <div><strong>0 元</strong><span>永久免费</span></div>
+        </div>
+      </div>
+      <div class="hero-collage" aria-hidden="true">
+        <figure>
+          <img src="https://picsum.photos/seed/freeasset-hero1/900/400" alt="永久免费素材网高清自然风光图片素材预览" loading="eager" decoding="async" width="900" height="400">
+          <figcaption>高清图片 · 4K 原图</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/freeasset-hero2/500/380" alt="免费矢量插画与图形元素素材预览" loading="lazy" decoding="async" width="500" height="380">
+          <figcaption>矢量图形</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/freeasset-hero3/500/380" alt="免费视频片段与背景音乐资源预览" loading="lazy" decoding="async" width="500" height="380">
+          <figcaption>视频音频</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="section-2" aria-labelledby="catTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Resource Library</span>
+        <h2 id="catTitle">素材分类：<span>四类核心资源一站备齐</span></h2>
+        <p>永久免费素材网按创作场景整理资源，帮助设计师、自媒体运营与中小团队快速找到可直接使用的图片、图形、音视频与模板。</p>
+      </div>
+      <div class="cat-grid">
+        <article class="cat-card">
+          <span class="cat-icon" aria-hidden="true">🖼</span>
+          <h3>高清图片</h3>
+          <p>风景、城市、人物、静物与背景纹理，提供多尺寸下载，宽幅大图适合海报与网页头图。</p>
+          <span class="cat-count">46,800+ 张</span>
+        </article>
+        <article class="cat-card">
+          <span class="cat-icon" aria-hidden="true">✒</span>
+          <h3>矢量图形</h3>
+          <p>可编辑矢量文件与图标集合，支持无损缩放，方便在包装、标识与界面设计中二次调整。</p>
+          <span class="cat-count">28,300+ 个</span>
+        </article>
+        <article class="cat-card">
+          <span class="cat-icon" aria-hidden="true">🎧</span>
+          <h3>音频与视频</h3>
+          <p>节奏背景音乐、环境音效与短视频片段，覆盖宣传片、直播片头与产品展示等常见用途。</p>
+          <span class="cat-count">21,500+ 条</span>
+        </article>
+        <article class="cat-card">
+          <span class="cat-icon" aria-hidden="true">📐</span>
+          <h3>版式模板</h3>
+          <p>海报、长图、社媒图文与演示页模板，改动文字即可套用，适合日常内容排期与活动筹备。</p>
+          <span class="cat-count">14,600+ 套</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Latest Assets</span>
+        <h2 id="worksTitle">热门素材：<span>本周下载量领先的作品</span></h2>
+        <p>以下素材均为永久免费素材网本周上新与高下载作品，点击筛选标签或输入关键词即可实时查找。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label for="searchInput" class="skip-link">搜索素材</label>
+          <input type="search" id="searchInput" placeholder="输入素材名称或关键词，如 城市 / 音乐 / 模板" autocomplete="off">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+        </div>
+        <div class="tag-row" role="group" aria-label="素材标签筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="图片" aria-pressed="false">图片</button>
+          <button class="tag-btn" data-tag="矢量" aria-pressed="false">矢量</button>
+          <button class="tag-btn" data-tag="音频" aria-pressed="false">音频</button>
+          <button class="tag-btn" data-tag="视频" aria-pressed="false">视频</button>
+          <button class="tag-btn" data-tag="模板" aria-pressed="false">模板</button>
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite"></p>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work-card" data-tag="图片" data-name="晨雾中的山脉高清图片">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/freeasset-w1/640/400" alt="晨雾中的山脉高清风景图片素材" loading="lazy" decoding="async" width="640" height="400">
+            <span class="work-badge">图片</span>
+          </div>
+          <div class="work-body">
+            <h3>晨雾山脉 · 4K 高清风景图</h3>
+            <div class="work-meta"><span>JPG / 4200×2800</span><span>已下载 8,240 次</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-count="126"><span aria-hidden="true">♡</span> 点赞 <b class="num">126</b></button>
+              <button class="mini-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="矢量" data-name="扁平风格城市天际线矢量插画">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/freeasset-w2/640/400" alt="扁平风格城市天际线矢量插画素材" loading="lazy" decoding="async" width="640" height="400">
+            <span class="work-badge">矢量</span>
+          </div>
+          <div class="work-body">
+            <h3>城市天际线 · 扁平矢量插画</h3>
+            <div class="work-meta"><span>AI / SVG 可编辑</span><span>已下载 6,015 次</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-count="98"><span aria-hidden="true">♡</span> 点赞 <b class="num">98</b></button>
+              <button class="mini-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="音频" data-name="清新轻快背景音乐">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/freeasset-w3/640/400" alt="清新轻快背景音乐素材封面" loading="lazy" decoding="async" width="640" height="400">
+            <span class="work-badge">音频</span>
+          </div>
+          <div class="work-body">
+            <h3>轻快春日 · 背景音乐片段</h3>
+            <div class="work-meta"><span>MP3 / 48 秒</span><span>已下载 5,430 次</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-count="77"><span aria-hidden="true">♡</span> 点赞 <b class="num">77</b></button>
+              <button class="mini-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="视频" data-name="慢速推进城市夜景视频片段">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/freeasset-w4/640/400" alt="慢速推进城市夜景视频片段素材封面" loading="lazy" decoding="async" width="640" height="400">
+            <span class="work-badge">视频</span>
+          </div>
+          <div class="work-body">
+            <h3>城市夜景 · 慢速推进视频片段</h3>
+            <div class="work-meta"><span>MP4 / 1080P 12 秒</span><span>已下载 4,880 次</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-count="64"><span aria-hidden="true">♡</span> 点赞 <b class="num">64</b></button>
+              <button class="mini-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="模板" data-name="极简商务海报版式模板">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/freeasset-w5/640/400" alt="极简商务海报版式模板预览图" loading="lazy" decoding="async" width="640" height="400">
+            <span class="work-badge">模板</span>
+          </div>
+          <div class="work-body">
+            <h3>极简商务 · 海报版式模板</h3>
+            <div class="work-meta"><span>PSD / 分层可改</span><span>已下载 3,960 次</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-count="55"><span aria-hidden="true">♡</span> 点赞 <b class="num">55</b></button>
+              <button class="mini-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="图片" data-name="青绿色渐变背景纹理图片">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/freeasset-w6/640/400" alt="青绿色渐变背景纹理高清图片" loading="lazy" decoding="async" width="640" height="400">
+            <span class="work-badge">图片</span>
+          </div>
+          <div class="work-body">
+            <h3>青绿渐变 · 背景纹理图</h3>
+            <div class="work-meta"><span>PNG / 3600×2400</span><span>已下载 3,415 次</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-count="41"><span aria-hidden="true">♡</span> 点赞 <b class="num">41</b></button>
+              <button class="mini-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="矢量" data-name="手绘线条图标集合">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/freeasset-w7/640/400" alt="手绘线条风格图标集合矢量素材" loading="lazy" decoding="async" width="640" height="400">
+            <span class="work-badge">矢量</span>
+          </div>
+          <div class="work-body">
+            <h3>手绘线条 · 图标集合</h3>
+            <div class="work-meta"><span>SVG / 120 个图标</span><span>已下载 3,020 次</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-count="48"><span aria-hidden="true">♡</span> 点赞 <b class="num">48</b></button>
+              <button class="mini-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="视频" data-name="咖啡热饮升腾慢镜头视频">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/freeasset-w8/640/400" alt="咖啡热饮升腾慢镜头视频素材封面" loading="lazy" decoding="async" width="640" height="400">
+            <span class="work-badge">视频</span>
+          </div>
+          <div class="work-body">
+            <h3>热饮慢镜头 · 生活视频片段</h3>
+            <div class="work-meta"><span>MP4 / 4K 8 秒</span><span>已下载 2,780 次</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-count="39"><span aria-hidden="true">♡</span> 点赞 <b class="num">39</b></button>
+              <button class="mini-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="模板" data-name="社交媒体长图排版模板">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/freeasset-w9/640/400" alt="社交媒体长图排版模板预览" loading="lazy" decoding="async" width="640" height="400">
+            <span class="work-badge">模板</span>
+          </div>
+          <div class="work-body">
+            <h3>社媒长图 · 排版模板</h3>
+            <div class="work-meta"><span>PSD / 1080 宽</span><span>已下载 2,240 次</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-count="33"><span aria-hidden="true">♡</span> 点赞 <b class="num">33</b></button>
+              <button class="mini-btn save-btn" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="advantages" aria-labelledby="advTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why Free Forever</span>
+        <h2 id="advTitle">下载优势：<span>永久免费素材网的坚持</span></h2>
+        <p>我们希望素材获取这件事保持简单。永久免费素材网在授权、速度与更新节奏上做了三项长期承诺。</p>
+      </div>
+      <div class="adv-grid">
+        <article class="adv-item">
+          <h3>零门槛下载</h3>
+          <p>不注册、不签到、不需要积分兑换，打开页面即可获取原图与源文件。所有标注免费的素材长期保持免费，不会在使用途中突然转为付费。</p>
+        </article>
+        <article class="adv-item">
+          <h3>授权说明清晰</h3>
+          <p>每份素材都附带简短授权说明，明确个人与商业用途的适用范围。需要标注来源的场景会在详情中标出，避免创作者反复确认风险。</p>
+        </article>
+        <article class="adv-item">
+          <h3>高速直链与多格式</h3>
+          <p>资源采用直链分发，图片同时提供 JPG 与透明 PNG，矢量提供 AI、SVG，音视频按常用分辨率打包，减少格式转换的额外步骤。</p>
+        </article>
+        <article class="adv-item">
+          <h3>每日稳定上新</h3>
+          <p>编辑团队每天筛选约 320 份新资源入库，按季节、节日与行业热点提前准备专题，方便运营同学按内容排期取用。</p>
+        </article>
+        <article class="adv-item">
+          <h3>关键词检索准确</h3>
+          <p>素材标题与标签经过统一整理，支持按主体、色调、场景与格式组合筛选，输入一个词就能定位到相近风格的作品。</p>
+        </article>
+        <article class="adv-item">
+          <h3>持续维护与纠错</h3>
+          <p>发现失效链接或文件异常，可通过页面反馈入口提交，处理周期通常在两个工作日内完成，并同步更新对应素材的下载状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-text">
+          <span class="eyebrow">Editorial Notes</span>
+          <h2 id="storyTitle" style="font-size:clamp(1.3rem,2.9vw,1.8rem);margin:0 0 .8rem">平台动态：素材库这一年的变化</h2>
+          <p>过去一年，永久免费素材网把重点放在两件事上：一是扩充可直接商用的高清图片与矢量图形，二是把音视频资源的编码统一到主流剪辑软件都能顺利导入的规格。完成这两轮整理后，整体下载成功率明显提升。</p>
+          <p>同时，我们上线了按标签筛选与关键词检索的即时反馈，输入「城市」「渐变」「背景音乐」等词句时，作品列表会同步收窄范围，无需多次翻页查找。</p>
+          <ul>
+            <li>新增 4K 视频片段 3,800 余条，全部提供 1080P 备选版本。</li>
+            <li>矢量素材补充分层源文件，便于改色与调整比例。</li>
+            <li>模板专区按海报、长图、演示页三类重新归类。</li>
+            <li>移动端页面加载体积压缩约 35%，弱网环境依旧流畅。</li>
+          </ul>
+          <a class="btn btn-outline" href="#works">回到素材列表</a>
+        </div>
+        <aside class="quote-box">
+          <p>“素材不该成为创意启动前的一道门槛。把搜索做准、把授权写清、把下载做快，这件事就足够了。”</p>
+          <cite>—— 永久免费素材网 编辑组</cite>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：<span>关于免费下载与使用</span></h2>
+        <p>整理了创作者最常咨询的几个问题，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">永久免费素材网的素材真的免费吗？</button>
+          <div class="faq-a">页面中标注「免费」的资源可长期免费下载与使用，不设积分、会员或隐藏付费环节。部分带品牌标识的素材会在详情页说明使用范围，下载前可先查看说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下载的素材可以用在商业项目里吗？</button>
+          <div class="faq-a">大多数图片、矢量、音视频与模板允许用于商业设计、广告投放与视频制作。具体以每份素材的授权说明为准，涉及人物肖像或第三方品牌的素材会单独标注。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要注册账号才能下载吗？</button>
+          <div class="faq-a">不需要。永久免费素材网采用开放下载方式，点击下载按钮即可获取文件，也无需签到或完成任务。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么搜索没有找到想要的素材？</button>
+          <div class="faq-a">可以尝试换用更通用的关键词，例如把「秋天公园长椅」拆成「秋天」或「长椅」；也可以先点击分类标签缩小范围，再浏览同风格作品。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">素材可以二次修改后再发布吗？</button>
+          <div class="faq-a">可以。矢量图形与版式模板支持改色、换图和重新排版，修改后的作品请在尊重原作者与授权说明的前提下使用。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-strip">
+        <div>
+          <h2 id="ctaTitle">从今天的素材开始一个项目</h2>
+          <p>挑一张图、一段音乐或一套模板，直接用在新的一天。永久免费素材网持续更新，随时回来取用。</p>
+        </div>
+        <a class="btn btn-primary" href="#works">前往素材库</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">素</span>永久免费素材网</div>
+        <p>高清图片、矢量图形、音频视频与版式模板，全部免费下载，长期免费供应，为创作者节省时间。</p>
+      </div>
+      <div>
+        <h3>素材分类</h3>
+        <ul>
+          <li><a href="#categories">高清图片</a></li>
+          <li><a href="#categories">矢量图形</a></li>
+          <li><a href="#categories">音频与视频</a></li>
+          <li><a href="#categories">版式模板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">热门素材</a></li>
+          <li><a href="#advantages">下载优势</a></li>
+          <li><a href="#story">平台动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <ul>
+          <li><a href="#faq">授权范围</a></li>
+          <li><a href="#faq">下载方式</a></li>
+          <li><a href="#faq">文件格式</a></li>
+          <li><a href="#faq">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 永久免费素材网 · 免费素材下载平台</span>
+      <span>素材版权归原作者所有，请按授权说明使用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"永久免费素材网",
+  "url":"https://www.yongjiuyuanmian.com/",
+  "description":"永久免费素材网提供高清图片、矢量图形、音频视频与版式模板，全部免费下载，无需注册，可商用。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yongjiuyuanmian.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"永久免费素材网",
+  "url":"https://www.yongjiuyuanmian.com/",
+  "description":"免费素材下载平台，提供高清图片、矢量图形、背景音乐与视频片段。",
+  "foundingDate":"2021-03-18",
+  "areaServed":"CN"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 关键词搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var statusEl = document.getElementById('filterStatus');
+  var grid = document.getElementById('workGrid');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var name = (card.getAttribute('data-name') || '') + ' ' + (card.querySelector('h3').textContent || '');
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var kwOk = !kw || name.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+
+    var oldEmpty = grid.querySelector('.empty-state');
+    if(oldEmpty){ oldEmpty.remove(); }
+    if(visible === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty-state';
+      empty.textContent = '没有找到匹配的素材，换一个关键词或切换标签试试。';
+      grid.appendChild(empty);
+      statusEl.textContent = '未找到相关素材。';
+    } else {
+      statusEl.textContent = '当前显示 ' + visible + ' 份素材' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + (activeTag === 'all' ? '' : '（分类：' + activeTag + '）') + '。';
+    }
+  }
+
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim().length > 0 && searchInput.value.trim().length < 2){
+      statusEl.textContent = '继续输入可精确匹配素材名称…';
+    }
+    applyFilter();
+  });
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+      toast('已切换到「' + (activeTag === 'all' ? '全部素材' : activeTag) + '」');
+    });
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '素材已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
