@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魅影直播_高清互动直播平台_魅影直播app下载</title>
+<meta name="description" content="魅影直播是专注高清互动体验的直播平台，提供才艺、游戏、知识直播与实时弹幕互动，支持魅影直播app下载，随时开启沉浸式观看与主播成长之路。">
+<meta name="keywords" content="魅影直播,魅影直播app,高清直播,互动直播,直播平台,魅影直播下载">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.meiying-live.example/">
+<meta property="og:title" content="魅影直播_高清互动直播平台_魅影直播app下载">
+<meta property="og:description" content="魅影直播专注高清互动直播体验，覆盖才艺、游戏、知识等多元内容，支持移动端与网页端实时互动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#8b6cff;
+  --brand-deep:#2a1d6b;
+  --accent:#ff6a8b;
+  --ink:#1b1b2f;
+  --ink-2:#4a4a63;
+  --ink-3:#6d6d85;
+  --line:#e4e2f0;
+  --bg:#f6f5fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(42,29,107,.10);
+  --shadow-lg:0 18px 50px rgba(42,29,107,.18);
+  --radius:16px;
+  --maxw:1180px;
+  font-size:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 1em}
+button{font:inherit;cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;gap:1.25rem;
+  padding:.85rem 1.25rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 16px rgba(91,61,245,.35);
+}
+.logo em{font-style:normal;color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  width:44px;height:44px;border-radius:12px;
+  background:var(--bg);color:var(--brand-deep);
+  place-items:center;font-size:1.35rem;line-height:1;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#efeaff;color:var(--brand)}
+.main-nav a[aria-current="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.header-cta{
+  padding:.6rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:700;
+  background:var(--ink);color:#fff;transition:.22s;white-space:nowrap;
+}
+.header-cta:hover{background:var(--brand);transform:translateY(-1px)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 520px at 88% -8%,rgba(255,106,139,.22),transparent 60%),
+    radial-gradient(900px 520px at 6% 8%,rgba(91,61,245,.28),transparent 62%),
+    linear-gradient(160deg,#241a5e 0%,#3a2790 46%,#5b3df5 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:90px;
+  background:linear-gradient(to top,var(--bg),transparent);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:var(--maxw);margin:0 auto;
+  padding:4.5rem 1.25rem 5.5rem;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.5rem;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.34rem .9rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.85rem;letter-spacing:.4px;margin-bottom:1.1rem;
+}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:#4be3a3;box-shadow:0 0 0 4px rgba(75,227,163,.25)}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:-.5px;margin-bottom:1rem;
+}
+.hero h1 span{
+  background:linear-gradient(100deg,#ffd7e1,#ffb3c8 40%,#c9bcff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:1.03rem;color:#e6e2ff;max-width:44ch;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.85rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.82rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  transition:.24s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 12px 28px rgba(0,0,0,.22)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,0,0,.28)}
+.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:1.9rem;flex-wrap:wrap;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats b{display:block;font-size:1.5rem;letter-spacing:.5px}
+.hero-stats span{font-size:.85rem;color:#cfc9f7}
+
+.hero-card{
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.1rem;
+  box-shadow:0 24px 60px rgba(10,6,40,.45);
+  backdrop-filter:blur(8px);
+}
+.hero-card .screen{
+  border-radius:16px;overflow:hidden;position:relative;background:#120d33;
+}
+.hero-card .screen img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .live-badge{
+  position:absolute;top:.8rem;left:.8rem;
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(255,42,90,.92);color:#fff;border-radius:999px;
+  padding:.24rem .7rem;font-size:.75rem;font-weight:700;
+}
+.hero-card .live-badge i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.hero-card .meta{
+  display:flex;justify-content:space-between;gap:1rem;
+  margin-top:.9rem;font-size:.85rem;color:#ded9ff;padding:0 .2rem .2rem;
+}
+.chat-feed{margin-top:.9rem;display:grid;gap:.5rem}
+.chat-feed div{
+  background:rgba(255,255,255,.1);border-radius:10px;
+  padding:.5rem .75rem;font-size:.82rem;color:#ece9ff;
+}
+.chat-feed b{color:#ffc2d2}
+
+/* ---------- 通用 section ---------- */
+.section{max-width:var(--maxw);margin:0 auto;padding:3.6rem 1.25rem}
+.section-head{max-width:720px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--brand);background:#ece7ff;border-radius:999px;
+  padding:.28rem .8rem;margin-bottom:.75rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.5rem,2.9vw,2.05rem);margin-bottom:.7rem}
+.section-head p{color:var(--ink-3);margin:0}
+
+/* ---------- 内容矩阵 + 筛选 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  padding:.5rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(91,61,245,.28)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  width:220px;max-width:100%;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(139,108,255,.18)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.35rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#d5ccff}
+.card .thumb{position:relative;background:#eee}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(27,27,47,.72);color:#fff;border-radius:8px;
+  padding:.2rem .6rem;font-size:.74rem;font-weight:700;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem}
+.card-body p{font-size:.88rem;color:var(--ink-3);margin:0}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3);
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.32rem .7rem;border-radius:999px;background:var(--bg);
+  color:var(--ink-2);font-size:.82rem;font-weight:600;transition:.2s;
+}
+.like-btn:hover{background:#ffe8ee;color:#e2416a}
+.like-btn.is-liked{background:#ffe1ea;color:#d9275c}
+.like-btn .heart{transition:transform .2s}
+.like-btn.is-liked .heart{transform:scale(1.16)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.5rem 1rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ---------- 平台亮点 ---------- */
+.features{background:linear-gradient(180deg,#fff,#f2efff)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.35rem;
+  border:1px solid var(--line);transition:.26s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d5ccff}
+.feature .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#efeaff,#ffe9f0);font-size:1.35rem;margin-bottom:.9rem;
+}
+.feature h3{font-size:1.06rem;margin-bottom:.45rem}
+.feature p{font-size:.9rem;color:var(--ink-3);margin:0}
+
+/* ---------- 时间线 ---------- */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tl-item{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.tl-item .date{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.6px}
+.tl-item h3{font-size:1rem;margin:.35rem 0 .4rem}
+.tl-item p{font-size:.88rem;color:var(--ink-3);margin:0}
+
+/* ---------- 下载/CTA ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#2a1d6b,#5b3df5 60%,#8b6cff);
+  color:#fff;border-radius:24px;padding:2.4rem;
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,106,139,.55),transparent 65%);
+  right:-90px;top:-120px;
+}
+.cta-band h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:.6rem}
+.cta-band p{color:#e2ddff;margin-bottom:1.2rem}
+.cta-band .btn-primary:hover{transform:translateY(-2px)}
+.cta-side{
+  position:relative;z-index:2;background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:1.1rem;
+  font-size:.88rem;
+}
+.cta-side ul{display:grid;gap:.5rem}
+.cta-side li{display:flex;gap:.55rem;align-items:flex-start}
+.cta-side li::before{content:"✓";color:#8ff0c2;font-weight:800}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.85rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.24s}
+.faq-item[open]{border-color:#cfc4ff;box-shadow:var(--shadow)}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";color:var(--brand);font-size:1.25rem;font-weight:700;
+  transition:transform .22s;flex-shrink:0;
+}
+.faq-item[open] summary::after{content:"–";transform:rotate(0)}
+.faq-item .answer{padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-3)}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#141031;color:#bdb8dc;padding:3rem 1.25rem 2rem;margin-top:2rem}
+.footer-inner{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.88rem;line-height:1.85}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{font-size:.88rem;transition:.2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:var(--maxw);margin:2rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.12);font-size:.82rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- 浮动工具 ---------- */
+.float-tools{position:fixed;right:1rem;bottom:1rem;display:grid;gap:.6rem;z-index:60}
+.float-tools button{
+  width:48px;height:48px;border-radius:14px;background:#fff;color:var(--brand-deep);
+  box-shadow:var(--shadow-lg);font-size:1.05rem;display:grid;place-items:center;
+  transition:.24s;border:1px solid var(--line);
+}
+.float-tools button:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+.riser{opacity:0;pointer-events:none;transition:opacity .3s}
+.riser.show{opacity:1;pointer-events:auto}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);
+  background:#1b1b2f;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.25rem 4.2rem}
+  .hero p.lead{max-width:100%}
+  .cta-band{grid-template-columns:1fr;padding:2rem}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1.1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .9rem}
+  .header-cta{display:none}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.2rem}
+  .hero-stats b{font-size:1.25rem}
+  .section{padding:2.6rem 1rem}
+  .cta-band{padding:1.6rem}
+  .footer-inner{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1.18rem}
+  .cards{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="魅影直播首页">
+      <span class="dot" aria-hidden="true">魅</span>
+      <span>魅影<em>直播</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#content" data-nav>直播内容</a></li>
+        <li><a href="#features" data-nav>平台亮点</a></li>
+        <li><a href="#news" data-nav>动态资讯</a></li>
+        <li><a href="#download" data-nav>下载体验</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#download">下载魅影直播</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag"><i aria-hidden="true"></i>魅影直播 · 高清互动场次持续更新中</span>
+        <h1 id="heroTitle">魅影直播，把每一场高清直播变成<span>可参与的现场</span></h1>
+        <p class="lead">魅影直播是一个以高清画质与实时互动为核心的直播平台，覆盖才艺展示、游戏竞技、生活分享与知识讲解等多元场景，让观众在弹幕、礼物与连麦之间真正走进直播间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">立即体验魅影直播</a>
+          <a class="btn btn-ghost" href="#content">浏览直播内容</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2600+</b><span>签约与入驻主播</span></div>
+          <div><b>1080P</b><span>默认高清直播画质</span></div>
+          <div><b>7×24</b><span>人工内容审核</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="魅影直播实时互动演示">
+        <div class="screen">
+          <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=900&q=70" alt="魅影直播主播在环形灯前进行才艺直播的现场画面" loading="lazy">
+          <span class="live-badge"><i aria-hidden="true"></i>LIVE 直播中</span>
+        </div>
+        <div class="meta">
+          <span>魅影直播间 · 舞台才艺</span>
+          <span>在看 12,864</span>
+        </div>
+        <div class="chat-feed" aria-hidden="true">
+          <div><b>星河：</b>这段运镜太稳了，魅影直播的画质真清楚。</div>
+          <div><b>阿柚子：</b>刚进直播间就被弹幕氛围留住了。</div>
+          <div><b>夜航：</b>连麦互动环节开始啦，主播快点人。</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 直播内容 + 筛选 -->
+  <section class="section" id="content" aria-labelledby="contentTitle">
+    <div class="section-head">
+      <span class="eyebrow">Live Content</span>
+      <h2 id="contentTitle">魅影直播的内容矩阵</h2>
+      <p>从才艺舞台到游戏竞技，从深夜电台到知识讲解，魅影直播以清晰的分区与标签体系帮助观众快速找到合拍的直播间，也帮助主播稳定积累属于自己的观众群。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="直播内容筛选">
+      <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="talented" aria-pressed="false">才艺舞台</button>
+      <button class="chip" data-filter="game" aria-pressed="false">游戏竞技</button>
+      <button class="chip" data-filter="life" aria-pressed="false">生活分享</button>
+      <button class="chip" data-filter="knowledge" aria-pressed="false">知识讲解</button>
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label for="liveSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索直播间</label>
+        <input id="liveSearch" type="search" placeholder="搜索直播间关键词…" autocomplete="off">
+      </form>
+    </div>
+
+    <div class="cards" id="cardGrid">
+      <article class="card" data-cat="talented" data-name="星河乐队 舞台现场">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="魅影直播才艺舞台直播间的主唱与乐队现场演出画面" loading="lazy">
+          <span class="tag">才艺舞台</span>
+        </div>
+        <div class="card-body">
+          <h3>星河乐队 · 深夜舞台</h3>
+          <p>每周三、周六固定开播，点歌互动与即兴改编是魅影直播里人气稳定的老牌节目。</p>
+          <div class="card-foot">
+            <span>在看 8,420</span>
+            <button class="like-btn" data-likes="1284"><span class="heart" aria-hidden="true">♥</span><span class="num">1284</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="game" data-name="夜航 电竞解说">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="魅影直播游戏竞技直播间里的电竞选手与操作界面" loading="lazy">
+          <span class="tag">游戏竞技</span>
+        </div>
+        <div class="card-body">
+          <h3>夜航 · 电竞解说频道</h3>
+          <p>赛事实时解说与战术复盘并行，魅影直播的弹幕同步功能让观众边看边议。</p>
+          <div class="card-foot">
+            <span>在看 6,915</span>
+            <button class="like-btn" data-likes="964"><span class="heart" aria-hidden="true">♥</span><span class="num">964</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="life" data-name="阿柚子 城市生活">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="魅影直播生活分享直播间里主播与观众交流的日常场景" loading="lazy">
+          <span class="tag">生活分享</span>
+        </div>
+        <div class="card-body">
+          <h3>阿柚子 · 城市生活日记</h3>
+          <p>从早餐摊到夜跑路线，陪你把普通的一天过成有节奏的生活流直播。</p>
+          <div class="card-foot">
+            <span>在看 5,203</span>
+            <button class="like-btn" data-likes="742"><span class="heart" aria-hidden="true">♥</span><span class="num">742</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="knowledge" data-name="林觉 影像课堂">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="魅影直播知识讲解直播间中讲师板书讲解的画面" loading="lazy">
+          <span class="tag">知识讲解</span>
+        </div>
+        <div class="card-body">
+          <h3>林觉 · 影像表达课堂</h3>
+          <p>讲解镜头语言与构图逻辑，魅影直播支持回放与图文笔记，适合反复消化。</p>
+          <div class="card-foot">
+            <span>在看 3,478</span>
+            <button class="like-btn" data-likes="615"><span class="heart" aria-hidden="true">♥</span><span class="num">615</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="talented" data-name="晚风 舞蹈直播">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=70" alt="魅影直播才艺舞台直播间里舞者跟随灯光起舞的场景" loading="lazy">
+          <span class="tag">才艺舞台</span>
+        </div>
+        <div class="card-body">
+          <h3>晚风 · 舞蹈训练室</h3>
+          <p>拆解动作与成舞串联交替进行，直播间设有慢速回看，方便跟练。</p>
+          <div class="card-foot">
+            <span>在看 4,860</span>
+            <button class="like-btn" data-likes="883"><span class="heart" aria-hidden="true">♥</span><span class="num">883</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="game" data-name="铁砧 桌游对局">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="魅影直播游戏竞技直播间里玩家正在进行桌面策略对局" loading="lazy">
+          <span class="tag">游戏竞技</span>
+        </div>
+        <div class="card-body">
+          <h3>铁砧 · 桌游对局室</h3>
+          <p>策略桌游实战开局，观众可在魅影直播间投票决定本轮选择，参与感十足。</p>
+          <div class="card-foot">
+            <span>在看 2,940</span>
+            <button class="like-btn" data-likes="537"><span class="heart" aria-hidden="true">♥</span><span class="num">537</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="life" data-name="小满 手作工坊">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="魅影直播生活分享直播间里主播进行手作体验的近景" loading="lazy">
+          <span class="tag">生活分享</span>
+        </div>
+        <div class="card-body">
+          <h3>小满 · 手作工坊</h3>
+          <p>从材料准备到成品收尾全程跟拍，弹幕提问会被逐一回应，适合边看边做。</p>
+          <div class="card-foot">
+            <span>在看 2,315</span>
+            <button class="like-btn" data-likes="468"><span class="heart" aria-hidden="true">♥</span><span class="num">468</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="knowledge" data-name="顾言 夜话栏目">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=70" alt="魅影直播知识讲解直播间里主播在话筒前进行音频夜话" loading="lazy">
+          <span class="tag">知识讲解</span>
+        </div>
+        <div class="card-body">
+          <h3>顾言 · 夜话栏目</h3>
+          <p>把复杂的议题讲成听得懂的故事，魅影直播的清晰音轨让深夜收听更舒服。</p>
+          <div class="card-foot">
+            <span>在看 1,977</span>
+            <button class="like-btn" data-likes="405"><span class="heart" aria-hidden="true">♥</span><span class="num">405</span></button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配到相关直播间，换一个关键词试试，例如“舞台”“电竞”“手作”。</p>
+    </div>
+  </section>
+
+  <!-- 平台亮点 -->
+  <section class="section" id="features" aria-labelledby="featuresTitle" style="background:linear-gradient(180deg,#fff,#f2efff);border-radius:28px 28px 0 0;">
+    <div class="section-head">
+      <span class="eyebrow">Platform</span>
+      <h2 id="featuresTitle">魅影直播为什么让人愿意留下来</h2>
+      <p>清晰、流畅、有回应，是我们对魅影直播体验最朴素的要求。技术能力与运营规则共同支撑起一场稳定可复看的直播。</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature">
+        <div class="ico" aria-hidden="true">🎥</div>
+        <h3>高清低延迟画质</h3>
+        <p>自适应码率在弱网环境下自动降档保流畅，网络恢复后无感回到高清，减少卡顿与花屏，让魅影直播的每场演出都看得清楚。</p>
+      </article>
+      <article class="feature">
+        <div class="ico" aria-hidden="true">💬</div>
+        <h3>实时弹幕与连麦</h3>
+        <p>弹幕提示与主播互动联动，点歌、投票、连麦申请在直播间内一键完成，观众不再只是旁观者，而是现场的一部分。</p>
+      </article>
+      <article class="feature">
+        <div class="ico" aria-hidden="true">🛡️</div>
+        <h3>内容安全机制</h3>
+        <p>魅影直播设有全时段人工审核与智能识别双重机制，配合举报与快速处置通道，为用户提供更干净的观看环境。</p>
+      </article>
+      <article class="feature">
+        <div class="ico" aria-hidden="true">🌱</div>
+        <h3>主播成长支持</h3>
+        <p>新主播可获得开播指引、设备调试建议与流量扶持计划，阶梯式成长体系让认真做内容的人更容易被看见。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="section-head">
+      <span class="eyebrow">Newsroom</span>
+      <h2 id="newsTitle">魅影直播动态与直播日历</h2>
+      <p>平台活动、功能更新与专题企划正在持续进行。关注魅影直播的近期安排，不错过每一场值得留意的直播。</p>
+    </div>
+    <div class="timeline">
+      <article class="tl-item">
+        <div class="date">2026 / 12 / 18</div>
+        <h3>「冬日舞台季」专题开启</h3>
+        <p>魅影直播联合三十余位才艺主播推出冬季主题直播周，包含原创音乐专场、舞蹈接力与观众点歌夜。</p>
+      </article>
+      <article class="tl-item">
+        <div class="date">2026 / 12 / 10</div>
+        <h3>移动端直播间页面优化</h3>
+        <p>新版布局调整了弹幕区与礼物栏的位置，减少误触；同时提升了低端机型的加载速度，进入直播间更快。</p>
+      </article>
+      <article class="tl-item">
+        <div class="date">2026 / 11 / 28</div>
+        <h3>知识讲解专区上线</h3>
+        <p>针对教学类内容新增章节标记与图文笔记功能，观众可在魅影直播中按知识点回看对应片段。</p>
+      </article>
+      <article class="tl-item">
+        <div class="date">2026 / 11 / 15</div>
+        <h3>主播成长营第十二期</h3>
+        <p>围绕镜头表达、灯光布置与互动节奏设计课程，学员结营后可申请新一轮推荐位曝光。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 下载 CTA -->
+  <section class="section" id="download" aria-labelledby="downloadTitle">
+    <div class="cta-band">
+      <div>
+        <h2 id="downloadTitle">下载魅影直播，把直播间装进口袋</h2>
+        <p>支持 iOS 与 Android 双端，安装包体积小巧，打开即可进入首页推荐流。魅影直播 app 端提供后台听直播、弹幕过滤与夜间模式等实用功能。</p>
+        <button class="btn btn-primary" id="copyBtn" type="button">复制下载链接</button>
+      </div>
+      <div class="cta-side">
+        <ul>
+          <li>高清播放与弱网自适应</li>
+          <li>弹幕、礼物与连麦三步直达</li>
+          <li>关注主播开播提醒</li>
+          <li>直播回放与片段收藏</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">关于魅影直播的常见问题</h2>
+      <p>以下是用户最常提到的几个问题，覆盖观看、开播与账号三个方向。</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>魅影直播支持哪些设备观看？</summary>
+        <div class="answer">魅影直播提供网页端与移动端两种入口，移动端覆盖 iOS 与 Android 主流版本。网页端无需安装即可观看，但连麦与部分互动功能建议在 app 内使用。</div>
+      </details>
+      <details class="faq-item">
+        <summary>如何在魅影直播开启自己的直播间？</summary>
+        <div class="answer">完成账号实名认证后，在个人中心提交开播申请并选择内容分区，审核通过即可开播。首次开播可获得新主播曝光扶持，平台也会提供设备与灯光的调试建议。</div>
+      </details>
+      <details class="faq-item">
+        <summary>直播卡顿或画面模糊怎么办？</summary>
+        <div class="answer">魅影直播会根据网络状况自动调整码率。如果持续卡顿，建议切换网络类型，或在播放设置中手动选择更稳定的清晰度档位，通常可以明显改善观看体验。</div>
+      </details>
+      <details class="faq-item">
+        <summary>遇到不良内容如何反馈？</summary>
+        <div class="answer">直播间右上角的更多菜单中提供举报入口，选择对应类型并提交后，审核团队会在收到反馈后尽快处理。魅影直播同时设有违规行为自动识别机制，配合人工复核。</div>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>魅影直播</h4>
+      <p>魅影直播专注高清互动直播体验，覆盖才艺、游戏、生活与知识等直播内容，持续优化画质、互动与安全保障，让每一场直播都值得停留。</p>
+    </div>
+    <div>
+      <h4>快速入口</h4>
+      <ul>
+        <li><a href="#content">直播内容</a></li>
+        <li><a href="#features">平台亮点</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>用户支持</h4>
+      <ul>
+        <li><a href="#download">魅影直播下载</a></li>
+        <li><a href="#faq">开播指引</a></li>
+        <li><a href="#faq">内容举报</a></li>
+        <li><a href="#top">回到首页</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 魅影直播 · 高清互动直播平台</span>
+    <span>魅影直播内容由平台与主播共同创作</span>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button id="likeFloat" type="button" aria-label="为魅影直播点赞">♥</button>
+  <button id="topBtn" class="riser" type="button" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('liveSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.likes, 10);
+      var cur = parseInt(num.textContent, 10);
+      num.textContent = liked ? cur + 1 : cur - 1;
+      if(liked){ btn.dataset.likes = base; }
+      showToast(liked ? '已为这场直播点亮红心' : '已取消点赞');
+    });
+  });
+
+  var likeFloat = document.getElementById('likeFloat');
+  var floatCount = 0;
+  likeFloat.addEventListener('click', function(){
+    floatCount++;
+    likeFloat.style.background = '#ffe1ea';
+    likeFloat.style.color = '#d9275c';
+    showToast(floatCount > 1 ? '已累计点赞 ' + floatCount + ' 次' : '感谢为魅影直播点赞');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    var done = function(){ showToast('魅影直播页面链接已复制'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "魅影直播",
+  "url": "https://www.meiying-live.example/",
+  "description": "魅影直播是专注高清互动体验的直播平台，提供才艺、游戏、知识直播与实时弹幕互动，支持魅影直播app下载。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "魅影直播",
+    "url": "https://www.meiying-live.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.meiying-live.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "魅影直播支持哪些设备观看？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "魅影直播提供网页端与移动端两种入口，移动端覆盖 iOS 与 Android 主流版本，网页端无需安装即可观看。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何在魅影直播开启自己的直播间？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "完成账号实名认证后，在个人中心提交开播申请并选择内容分区，审核通过即可开播，新主播可获曝光扶持。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "直播卡顿或画面模糊怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "魅影直播会根据网络状况自动调整码率，也可在播放设置中手动选择更稳定的清晰度档位。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "遇到不良内容如何反馈？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "直播间菜单中提供举报入口，提交后审核团队会尽快处理，魅影直播同时设有智能识别与人工复核机制。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
