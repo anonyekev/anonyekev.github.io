@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二区二区二_二区二区二创作平台_二区二区二作品与资讯</title>
+<meta name="description" content="二区二区二官方品牌网站，汇聚二区二区二原创作品、创作者计划、活动资讯与常见问题，了解二区二区二团队与社区生态。">
+<meta name="keywords" content="二区二区二,二区二区二创作平台,二区二区二作品,二区二区二资讯">
+<meta name="theme-color" content="#1f3a5f">
+<meta property="og:title" content="二区二区二_二区二区二创作平台_二区二区二作品与资讯">
+<meta property="og:description" content="二区二区二官方品牌网站，汇聚原创作品、创作者计划、活动资讯与常见问题。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f3a5f;
+  --primary-2:#2f6f8f;
+  --accent:#e8833a;
+  --ink:#1b2430;
+  --ink-2:#4a5766;
+  --line:#dfe5ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#2e8b6f;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,43,70,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.52vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.8rem;top:.8rem;border-radius:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:4.1rem}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  color:var(--primary);display:flex;align-items:center;gap:.55rem;flex-shrink:0;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(47,111,143,.14);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);transition:.22s;
+}
+.nav a:hover,.nav a.is-active{color:var(--primary);background:rgba(47,111,143,.1)}
+.nav-toggle{
+  margin-left:auto;display:none;width:2.6rem;height:2.6rem;border-radius:10px;
+  border:1px solid var(--line);align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--primary);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:1.15rem;height:2px;background:var(--primary);
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(120% 120% at 85% 0%,rgba(232,131,58,.5),transparent 55%),
+    linear-gradient(140deg,#16304d 0%,#1f3a5f 45%,#2f6f8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  padding:.35rem .8rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.35);color:#e8f1f7;
+  background:rgba(255,255,255,.08);
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);line-height:1.22;margin:.9rem 0 .8rem;
+  letter-spacing:.01em;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffcda8}
+.hero p.lead{color:#dbe7f1;font-size:1.02rem;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.94rem;
+  transition:.24s;border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#1b2430;box-shadow:0 8px 22px rgba(232,131,58,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,131,58,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.2rem;list-style:none;padding:0}
+.hero-stats li{min-width:6.2rem}
+.hero-stats b{display:block;font-size:1.55rem;color:#fff;line-height:1.3}
+.hero-stats span{font-size:.83rem;color:#b9cddd}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:20px;box-shadow:0 24px 50px rgba(9,22,38,.45);
+  border:1px solid rgba(255,255,255,.18);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;right:-.4rem;bottom:-1rem;
+  background:#fff;color:var(--primary);border-radius:14px;
+  padding:.7rem 1rem;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.55rem;
+}
+.hero-badge i{width:.6rem;height:.6rem;border-radius:50%;background:var(--ok);display:block}
+
+/* sections */
+section{padding:clamp(2.8rem,5vw,4.6rem) 0}
+.section-head{max-width:44rem;margin-bottom:2.1rem}
+.section-head .tag{
+  font-size:.78rem;letter-spacing:.14em;color:var(--primary-2);font-weight:700;
+  text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.35;margin:.5rem 0 .7rem;
+  color:var(--primary);font-weight:800;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.intro-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.intro-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem}
+.intro-list li{display:flex;gap:.75rem;align-items:flex-start;color:var(--ink-2);font-size:.95rem}
+.intro-list li::before{
+  content:"";flex-shrink:0;margin-top:.5rem;width:.55rem;height:.55rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary-2),var(--accent));
+}
+
+/* works filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.88rem;transition:.22s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip.is-active{background:var(--primary);color:#fff;border-color:var(--primary);box-shadow:0 6px 16px rgba(31,58,95,.24)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;background:#fff;min-width:min(100%,15rem)}
+.search-box input{border:0;outline:none;font:inherit;font-size:.9rem;width:100%;background:transparent;color:var(--ink)}
+.search-box svg{flex-shrink:0;opacity:.55}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .26s,box-shadow .26s,border-color .26s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(23,43,70,.12);border-color:#c8d6e4}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-cat{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(255,255,255,.93);color:var(--primary);
+  font-size:.74rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--primary);line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.3rem}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag-pill{font-size:.74rem;color:var(--primary-2);background:rgba(47,111,143,.1);padding:.16rem .5rem;border-radius:6px}
+.card-actions{display:flex;gap:.45rem;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.83rem;color:var(--ink-2);
+  padding:.3rem .58rem;border-radius:8px;border:1px solid var(--line);transition:.2s;background:#fff;
+}
+.icon-btn:hover{border-color:var(--primary-2);color:var(--primary)}
+.icon-btn.is-on{color:var(--accent);border-color:var(--accent);background:rgba(232,131,58,.1)}
+.icon-btn.liked{color:#c0392b;border-color:#e6a9a1;background:rgba(192,57,43,.07)}
+.empty{text-align:center;color:var(--ink-2);padding:2.2rem 1rem;font-size:.95rem;display:none}
+
+/* news */
+.news-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:1.6rem}
+.news-feature{border-radius:var(--radius);overflow:hidden;position:relative;box-shadow:var(--shadow)}
+.news-feature img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-feature .cap{
+  position:absolute;inset:auto 0 0 0;padding:1.6rem 1.2rem 1.1rem;
+  background:linear-gradient(transparent,rgba(14,28,44,.88));color:#fff;
+}
+.news-feature .cap b{display:block;font-size:1.12rem;margin-bottom:.28rem}
+.news-feature .cap span{font-size:.84rem;color:#c9dbe8}
+.news-list{display:grid;gap:.9rem;align-content:start}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  transition:.24s;cursor:pointer;
+}
+.news-item:hover{border-color:var(--primary-2);box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--primary-2);font-weight:600}
+.news-item h3{margin:.3rem 0 .2rem;font-size:.98rem;color:var(--primary)}
+.news-item p{margin:0;font-size:.86rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;transition:.24s}
+.faq-item[open]{border-color:var(--primary-2);box-shadow:var(--shadow)}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:1rem 1.1rem;font-weight:700;color:var(--primary);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";font-size:1.35rem;color:var(--accent);transition:transform .24s;line-height:1;
+}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item .ans{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#16304d,#2f6f8f);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 40px rgba(23,43,70,.22);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.85rem);color:#fff}
+.cta p{margin:0;color:#cfe0ec;font-size:.95rem;max-width:40em}
+.cta .btn-primary{white-space:nowrap}
+
+/* footer */
+footer{background:#12263d;color:#b8c9d8;padding:3rem 0 1.5rem;margin-top:2.4rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem}
+.foot-grid a:hover{color:#ffcda8}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem}
+.foot-brand p{font-size:.88rem;color:#9fb4c6;margin:0 0 1rem;max-width:24em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa5b8;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(31,58,95,.35);opacity:0;transform:translateY(12px);
+  transition:.3s;pointer-events:none;z-index:70;font-size:1.1rem;
+}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:var(--primary-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .news-layout{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;margin:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 14px 26px rgba(23,43,70,.1);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.7rem 1.2rem 1.1rem;gap:.2rem}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .intro-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .cards{grid-template-columns:1fr}
+  .hero-badge{right:.4rem;bottom:-.8rem}
+}
+@media (max-width:480px){
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .filter-bar{gap:.45rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"二区二区二",
+  "alternateName":"二区二区二创作平台",
+  "url":"https://www.erqu-erqu-er.example/",
+  "description":"二区二区二官方品牌网站，提供二区二区二原创作品、创作者计划与活动资讯。",
+  "foundingDate":"2019",
+  "sameAs":["https://www.erqu-erqu-er.example/about"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"品牌合作",
+    "email":"hello@erqu-erqu-er.example",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>二区二区二</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav"><span></span></button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">关于我们</a></li>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入共创</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">二区二区二 · 原创内容品牌</span>
+        <h1 id="heroTitle">二区二区二，把每一个灵感<em>做成立得住的作品</em></h1>
+        <p class="lead">二区二区二专注原创内容策划、视觉设计与社区共创，从选题打磨到作品上线，提供一套透明、可持续的创作流程。我们相信好内容值得被认真对待，也值得被更多人看见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览二区二区二作品</a>
+          <a class="btn btn-ghost" href="#join">申请加入共创</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>1,860+</b><span>已发布作品</span></li>
+          <li><b>320+</b><span>签约创作者</span></li>
+          <li><b>98%</b><span>项目按期交付</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=70" alt="二区二区二创作团队在明亮的工作室里围绕桌面讨论选题方案" width="1000" height="750" fetchpriority="high">
+        <div class="hero-badge"><i></i><span>本周新增 12 件二区二区二作品</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">About 二区二区二</span>
+        <h2 id="aboutTitle">一个把内容当作长期事业的二区二区二团队</h2>
+        <p>二区二区二成立于 2019 年，最初只是一间小小的选题角，如今成长为覆盖策划、设计、影像与社区运营的完整创作团队。我们坚持三件事：选题真实、表达克制、交付稳定。</p>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>在二区二区二，每件作品都会经历选题论证、草图评审、成稿测试与上线复盘四个环节。我们不做流水线式的复制，而是让每个项目都保留独立的判断与审美的痕迹。这种节奏让二区二区二的作品在不同平台上都保持了稳定的辨识度。</p>
+          <ul class="intro-list">
+            <li><span><strong>选题阶段：</strong>以真实场景为起点，先确认「谁需要」，再讨论「怎么做」。</span></li>
+            <li><span><strong>设计阶段：</strong>配色、字号与版式按可读性优先，拒绝堆砌式表达。</span></li>
+            <li><span><strong>共创阶段：</strong>开放共创席位，社区成员可参与评审与反馈。</span></li>
+            <li><span><strong>复盘阶段：</strong>每件二区二区二作品都会留下可复用的经验记录。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="二区二区二工作室的开放式办公区域，长桌上摆放着设计稿与色卡" width="900" height="620" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Works 二区二区二</span>
+        <h2 id="worksTitle">二区二区二精选作品与创作项目</h2>
+        <p>按类别筛选，或直接搜索关键词，快速定位你感兴趣的二区二区二作品。点击爱心可以点赞，点击星标可收藏到心愿单。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip is-active" data-cat="all">全部</button>
+        <button class="chip" data-cat="视觉">视觉设计</button>
+        <button class="chip" data-cat="影像">影像记录</button>
+        <button class="chip" data-cat="文字">文字编辑</button>
+        <button class="chip" data-cat="活动">社区活动</button>
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input type="search" id="workSearch" placeholder="搜索二区二区二作品…" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="cards" id="workCards">
+        <article class="card" data-cat="视觉" data-text="城市漫游 字体 版式 视觉设计 二区二区二">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&q=70" alt="二区二区二城市漫游字体视觉设计作品的主视觉海报" width="800" height="500" loading="lazy">
+            <span class="card-cat">视觉设计</span>
+          </div>
+          <div class="card-body">
+            <h3>城市漫游 · 一套会呼吸的字体系统</h3>
+            <p>为二区二区二年度视觉计划设计的字体与版式体系，强调留白与步调，让信息在移动端也能一眼落地。</p>
+            <div class="tags"><span class="tag-pill">字体</span><span class="tag-pill">版式</span></div>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="128" aria-label="点赞该作品"><span aria-hidden="true">♥</span><span class="num">128</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏该作品"><span aria-hidden="true">★</span><span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影像" data-text="清晨六点 影像 记录 短片 二区二区二">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="二区二区二清晨六点影像记录的街景拍摄现场" width="800" height="500" loading="lazy">
+            <span class="card-cat">影像记录</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六点 · 街区的第一束光</h3>
+            <p>连续七天跟拍同一街区，记录开门声、蒸汽与脚步声，用克制的镜头语言呈现日常秩序。</p>
+            <div class="tags"><span class="tag-pill">短片</span><span class="tag-pill">纪录</span></div>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="96" aria-label="点赞该作品"><span aria-hidden="true">♥</span><span class="num">96</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏该作品"><span aria-hidden="true">★</span><span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文字" data-text="手艺人 采访 专栏 文字编辑 二区二区二">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="二区二区二手艺人采访专栏的桌面写作场景与手稿" width="800" height="500" loading="lazy">
+            <span class="card-cat">文字编辑</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺人说 · 十二位创作者的慢工】
+            </h3>
+            <p>二区二区二走访十二位手艺人，用问答体记录他们的工具、耐心与取舍，形成一组可反复阅读的长文专栏。</p>
+            <div class="tags"><span class="tag-pill">专栏</span><span class="tag-pill">采访</span></div>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="74" aria-label="点赞该作品"><span aria-hidden="true">♥</span><span class="num">74</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏该作品"><span aria-hidden="true">★</span><span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动" data-text="共创集市 线下 活动 社区 二区二区二">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="二区二区二共创集市活动现场的摊位与人流" width="800" height="500" loading="lazy">
+            <span class="card-cat">社区活动</span>
+          </div>
+          <div class="card-body">
+            <h3>共创集市 · 把作品摆到街角</h3>
+            <p>二区二区二年度线下活动，邀请创作者带着半成品来到现场，接受路人与同行的即时反馈。</p>
+            <div class="tags"><span class="tag-pill">线下</span><span class="tag-pill">共创</span></div>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="152" aria-label="点赞该作品"><span aria-hidden="true">♥</span><span class="num">152</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏该作品"><span aria-hidden="true">★</span><span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="视觉" data-text="色彩手册 品牌 视觉 规范 二区二区二">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=800&q=70" alt="二区二区二色彩手册中摊开的色卡与品牌视觉规范手册" width="800" height="500" loading="lazy">
+            <span class="card-cat">视觉设计</span>
+          </div>
+          <div class="card-body">
+            <h3>色彩手册 · 品牌主色的十种用法</h3>
+            <p>梳理二区二区二主色与中性色的搭配边界，给出对比度校验后的可读性建议，供合作方直接取用。</p>
+            <div class="tags"><span class="tag-pill">配色</span><span class="tag-pill">规范</span></div>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="88" aria-label="点赞该作品"><span aria-hidden="true">♥</span><span class="num">88</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏该作品"><span aria-hidden="true">★</span><span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影像" data-text="声音地图 影像 声音 采集 二区二区二">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=800&q=70" alt="二区二区二声音地图采集项目中使用的录音设备" width="800" height="500" loading="lazy">
+            <span class="card-cat">影像记录</span>
+          </div>
+          <div class="card-body">
+            <h3>声音地图 · 用耳朵标记一座城</h3>
+            <p>二区二区二成员沿固定路线采集环境声，配以手绘地图呈现声音的密度变化，可在线试听片段。</p>
+            <div class="tags"><span class="tag-pill">声音</span><span class="tag-pill">地图</span></div>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="61" aria-label="点赞该作品"><span aria-hidden="true">♥</span><span class="num">61</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏该作品"><span aria-hidden="true">★</span><span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到匹配的二区二区二作品，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">News 二区二区二</span>
+        <h2 id="newsTitle">二区二区二最新动态与创作资讯</h2>
+        <p>团队公告、共创进展与行业观察，持续更新，让关注二区二区二的人第一时间了解项目走向。</p>
+      </div>
+      <div class="news-layout">
+        <article class="news-feature">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70" alt="二区二区二年度共创计划发布会上成员在台上分享" width="1000" height="560" loading="lazy">
+          <div class="cap">
+            <b>二区二区二发布 2026 年度共创计划</b>
+            <span>2026 年 12 月 18 日 · 团队公告 · 开放 60 个共创席位</span>
+          </div>
+        </article>
+        <div class="news-list">
+          <div class="news-item">
+            <time datetime="2026-12-15">2026-12-15</time>
+            <h3>二区二区二色彩手册更新至第二版</h3>
+            <p>新增深色背景适配章节，并补充了三组高对比度文字配色建议。</p>
+          </div>
+          <div class="news-item">
+            <time datetime="2026-12-09">2026-12-09</time>
+            <h3>共创集市线下活动顺利收官</h3>
+            <p>三天活动共接待访客约 2,400 人次，收集有效反馈 486 条，已整理成公开记录。</p>
+          </div>
+          <div class="news-item">
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h3>二区二区二创作者签约通道持续开放</h3>
+            <p>面向视觉、影像与文字方向，支持个人与小组形式投稿，评审周期为十个工作日。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ 二区二区二</span>
+        <h2 id="faqTitle">关于二区二区二的常见问题</h2>
+        <p>以下问题来自社区反馈中出现频率最高的内容，如有其它疑问，可通过页面底部联系方式与我们沟通。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>二区二区二是一家怎样的机构？</summary>
+          <p class="ans">二区二区二是以原创内容为核心的创作团队，业务涵盖视觉设计、影像记录、文字编辑与社区活动策划。我们以小团队协作的方式推进项目，重视交付质量与表达的真实性。</p>
+        </details>
+        <details class="faq-item">
+          <summary>如何申请加入二区二区二的共创计划？</summary>
+          <p class="ans">在「加入共创」板块提交作品集与简短自述即可。评审关注选题判断力与完成度，不要求过往成绩。通过后会收到结对导师与项目排期说明。</p>
+        </details>
+        <details class="faq-item">
+          <summary>二区二区二的作品可以转载或合作使用吗？</summary>
+          <p class="ans">页面展示的作品版权归创作者与二区二区二共同所有。机构合作、转载与非商业引用均可在说明用途后申请授权，我们通常在五个工作日内答复。</p>
+        </details>
+        <details class="faq-item">
+          <summary>二区二区二每年有几次线下活动？</summary>
+          <p class="ans">常规安排为每年两场大型共创集市，另视项目节奏组织若干次小型工作坊与开放日，具体时间会在动态资讯中提前公布。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">把你的选题讲给二区二区二听</h2>
+          <p>无论你擅长画面、文字还是声音，只要愿意把想法做完，二区二区二就能提供流程、评审与上线支持。提交后我们会在一周内回复。</p>
+        </div>
+        <a class="btn btn-primary" href="#join" id="joinBtn">预约共创沟通</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot"></span>二区二区二</div>
+        <p>二区二区二专注原创内容策划与社区共创，把每一个灵感做成立得住的作品。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">共创申请</a></li>
+          <li><a href="#works">作品评选</a></li>
+          <li><a href="#news">线下活动</a></li>
+          <li><a href="#faq">合作授权</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系二区二区二</h4>
+        <ul>
+          <li><a href="mailto:hello@erqu-erqu-er.example">hello@erqu-erqu-er.example</a></li>
+          <li>工作日 10:00 – 18:00</li>
+          <li>评审周期约 10 个工作日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 二区二区二 · 保留所有权利</span>
+      <span>内容更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id); });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workCards .card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.text || '') + ' ' + card.textContent.toLowerCase();
+      var kwOk = !kw || text.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n -= 1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n += 1;
+        showToast('感谢点赞，已记录');
+      }
+      btn.dataset.count = n;
+      numEl.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var txt = btn.querySelector('.fav-text');
+      if(btn.classList.contains('is-on')){
+        btn.classList.remove('is-on');
+        txt.textContent = '收藏';
+        showToast('已从心愿单移除');
+      }else{
+        btn.classList.add('is-on');
+        txt.textContent = '已收藏';
+        showToast('已收藏到二区二区二心愿单');
+      }
+    });
+  });
+
+  /* 资讯项点击反馈 */
+  document.querySelectorAll('.news-item').forEach(function(item){
+    item.setAttribute('tabindex','0');
+    item.setAttribute('role','button');
+    function act(){ showToast('已打开：' + item.querySelector('h3').textContent); }
+    item.addEventListener('click', act);
+    item.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); act(); }
+    });
+  });
+
+  /* 预约入口 */
+  document.getElementById('joinBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    showToast('已收到预约意向，我们将通过邮箱联系你');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
